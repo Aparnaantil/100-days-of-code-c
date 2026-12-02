@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+struct Student {
+    char name[30];
+    int roll;
+    int marks;
+};
+
+void printStudent(struct Student student) {
+    printf("Name: %s | Roll: %d | Marks: %d",
+           student.name, student.roll, student.marks);
+}
+
+int main() {
+    struct Student student = {"Neha", 104, 92};
+
+    printStudent(student);
+
+    return 0;
+}
