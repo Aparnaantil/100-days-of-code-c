@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+struct Student {
+    char name[30];
+    int roll;
+    float marks;
+};
+
+int main() {
+    struct Student students[5] = {
+        {"Aman", 1, 85.5},
+        {"Riya", 2, 90.0},
+        {"Karan", 3, 78.5},
+        {"Neha", 4, 88.0},
+        {"Rahul", 5, 92.5}
+    };
+
+    printf("Name\tRoll\tMarks\n");
+
+    for (int i = 0; i < 5; i++) {
+        printf("%s\t%d\t%.2f\n",
+               students[i].name,
+               students[i].roll,
+               students[i].marks);
+    }
+
+    return 0;
+}
