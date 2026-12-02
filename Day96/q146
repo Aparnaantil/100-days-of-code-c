@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+struct Date {
+    int day;
+    int month;
+    int year;
+};
+
+struct Employee {
+    char name[30];
+    int id;
+    struct Date joiningDate;
+};
+
+int main() {
+    struct Employee employee = {
+        "Raj",
+        11,
+        {12, 5, 2020}
+    };
+
+    printf("Name: %s | ID: %d | Joining Date: %02d/%02d/%d",
+           employee.name,
+           employee.id,
+           employee.joiningDate.day,
+           employee.joiningDate.month,
+           employee.joiningDate.year);
+
+    return 0;
+}
